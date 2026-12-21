@@ -2,3 +2,5 @@
 --extra-index-url https://pypi.org/simple/
 torch
 torchvision
+gradio
+facenet-pytorch
